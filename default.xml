@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="yocto" fetch="https://git.yoctoproject.org"/>
+  <remote name="oe" fetch="https://git.openembedded.org"/>
+  <remote name="github" fetch="https://github.com"/>
+
+  <default remote="yocto" revision="refs/heads/scarthgap" sync-j="4"/>
+
+  <project name="poky"
+           path="rtk-yocto"
+           revision="dabe9e157f4eacfeb0bb866391eada8c49a60c06"/>
+
+  <project name="meta-openembedded"
+           path="rtk-yocto/meta-openembedded"
+           remote="oe"
+           revision="2338409efc51cf2022ff5610a9fb689251706e2b"/>
+
+  <project name="meta-qt5/meta-qt5"
+           path="rtk-yocto/meta-qt5"
+           remote="github"
+           revision="eb828418264a49b8d00035cb3d7b12fcea3be801"/>
+
+  <project name="nnstreamer/meta-neural-network"
+           path="rtk-yocto/meta-neural-network"
+           remote="github"
+           revision="c14458c94ebddc0dc5045da5d9aafd699c2e50dd"/>
+</manifest>
