@@ -27,5 +27,6 @@
 
   <project name="centrondesign/meta-rtk"
            path="rtk-yocto/meta-rtk"
-           remote="github"/>
+           remote="github"
+           revision="main"/>
 </manifest>
