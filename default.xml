@@ -24,4 +24,8 @@
            path="rtk-yocto/meta-neural-network"
            remote="github"
            revision="c14458c94ebddc0dc5045da5d9aafd699c2e50dd"/>
+
+  <project name="centrondesign/meta-rtk"
+           path="rtk-yocto/meta-rtk"
+           remote="github"/>
 </manifest>
