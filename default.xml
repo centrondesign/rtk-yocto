@@ -25,6 +25,20 @@
            remote="github"
            revision="c14458c94ebddc0dc5045da5d9aafd699c2e50dd"/>
 
+  <project name="OSSystems/meta-browser"
+           path="rtk-yocto/meta-browser"
+           remote="github"
+           revision="168d284276730e7109426075a1c53ab2fc677639"/>
+
+  <project name="kraj/meta-clang"
+           path="rtk-yocto/meta-clang"
+           remote="github"
+           revision="76596813cd0061bd9818a80926e6900af61fcaa0"/>
+
+  <project name="meta-lts-mixins"
+           path="rtk-yocto/meta-lts-mixins"
+           revision="96deb45139df027473faf0938fe006d33c45c375"/>
+
   <project name="centrondesign/meta-rtk"
            path="rtk-yocto/meta-rtk"
            remote="github"
